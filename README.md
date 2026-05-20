@@ -10,7 +10,7 @@ What ships here:
 
 - `.github/copilot-instructions.md` — the repo's engineering standards.
 - `.github/instructions/` — auto-attached, layer-scoped rules.
-- `.github/prompts/` — eight copy-paste-ready demo prompts.
+- `.github/prompts/` — ten copy-paste-ready demo prompts.
 - `.github/skills/` — reusable procedures Copilot can apply on demand.
 - `docs/` — speaker script, runbook, pitch, architecture, before/after, troubleshooting.
 
@@ -27,7 +27,9 @@ What ships here:
 | 5. Skills | Reusable procedures (tests, observability, reviews) | [`05-generate-tests.prompt.md`](.github/prompts/05-generate-tests.prompt.md) |
 | 6. Refactor on standard | The same rules clean up legacy code | [`06-refactor-for-quality.prompt.md`](.github/prompts/06-refactor-for-quality.prompt.md) |
 | 7. Agent mode | Copilot edits, builds, tests, fixes in a loop | [`07-agent-mode-end-to-end.prompt.md`](.github/prompts/07-agent-mode-end-to-end.prompt.md) |
-| 8. Code review | The same rules grade the generated code | [`08-code-review.prompt.md`](.github/prompts/08-code-review.prompt.md) |
+| 8. Code review (Ask) | The same rules grade the generated code | [`08-code-review.prompt.md`](.github/prompts/08-code-review.prompt.md) |
+| 9. Agent-mode review | Agent runs build + tests + writes `REVIEW.md` | [`09-agent-code-review.prompt.md`](.github/prompts/09-agent-code-review.prompt.md) |
+| 10. Agent-mode diagrams | Agent reads source + generates Mermaid architecture | [`10-agent-architecture-diagrams.prompt.md`](.github/prompts/10-agent-architecture-diagrams.prompt.md) |
 
 ---
 
@@ -75,7 +77,9 @@ Business capabilities generated during the demo:
 │   │   ├── 05-generate-tests.prompt.md
 │   │   ├── 06-refactor-for-quality.prompt.md
 │   │   ├── 07-agent-mode-end-to-end.prompt.md
-│   │   └── 08-code-review.prompt.md
+│   │   ├── 08-code-review.prompt.md
+│   │   ├── 09-agent-code-review.prompt.md
+│   │   └── 10-agent-architecture-diagrams.prompt.md
 │   └── skills/
 │       ├── create-secure-api.skill.md
 │       ├── generate-tests.skill.md
